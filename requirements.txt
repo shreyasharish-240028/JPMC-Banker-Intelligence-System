@@ -1,0 +1,13 @@
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.9
+xgboost>=2.0
+shap>=0.51
+mlflow>=2.0
+streamlit>=1.58
+matplotlib>=3.11
+seaborn>=0.13
+mysql-connector-python>=9.7
+faker>=2.3
+jupyterlab>=4.0
+openpyxl>=3.1
